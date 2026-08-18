@@ -133,8 +133,8 @@ void go(char** Buffer, unsigned long Length, void** DispatchCtx) {
 
 Here's what it looks like in practice. 
 
-![The operator launches the clipboard monitor as an async task and continues running commands against the implant without any interruption.](1.png)
+The operator launches the clipboard monitor as an async task and continues running commands against the implant without any interruption.
+![](1.png)
 
- As soon as the target copies a database connection string, the captured content appears in real time under the Async Tasks output. The implant's main thread stays responsive throughout the entire operation. 
-
-![Clipboard content captured in real time under "Async tasks", while the implant remains fully operational and responsive to new commands.](2.png)
+As soon as the target copies a database connection string, the captured content appears in real time under the Async Tasks output. The implant's main thread stays responsive throughout the entire operation. 
+![](2.png)
